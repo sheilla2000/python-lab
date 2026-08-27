@@ -7,3 +7,18 @@ def is_even(n):
 
 def celsius_to_fahrenheit(v):
     return (v * 9/5) + 32
+from utils import square, is_even, celsius_to_fahrenheit
+
+def main():
+    num = int(input("enter a number: "))
+    
+    sq = square(num)
+    even_status = is_even(num)
+    fahrenheit = celsius_to_fahrenheit(num)
+    
+    print(f"square:{sq}")
+    print(f"the number is {even_status}")
+    print(f"fahrenheit equivalent:{fahrenheit}")
+
+if __name__ == "__main__":
+    main()  
